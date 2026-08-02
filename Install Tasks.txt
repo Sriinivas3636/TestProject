@@ -1,0 +1,52 @@
+vti.ldapobiee.svc 
+PWDProdBI#@202205
+
+Pending::-
+=========
+Scripts:
+	Maintenance Script (is Phytan install required on system, any documents) - not required
+	Auto OBIEE Restart when server is restarted
+	OBIEE Authorization Import (Groups Sync between LDAP and DB)
+
+SSL Certificates for bi.videojet.com - send mail on 23rd MAY
+
+Bulk Enable Agents - pending******
+
+
+Completed::-
+============
+Application Roles imported -  configured
+Java Tuning
+Theme and images 
+LDAP PROD Configured
+SSL Certificates, DNS - for biuat.videojet.com
+BAR File from PROD or ****Manually copied WebCatalog and RPD
+Usage Tracking/Instanceconfig/NQSconfig changes - completed
+Custom WAR Files import - completed 
+Flashfiles support Patch - done - p29780273_122140_MSWIN-x86-64 --- update on 6/6/22=https://support.oracle.com/epmos/faces/DocumentDisplay?_afrLoop=96937498754114&parent=EXTERNAL_SEARCH&sourceId=HOWTO&id=2111430.1&_afrWindowMode=0&_adf.ctrl-state=ko12c04p5_53
+Impersonate user and configuration -Done
+	Delete Logs Script
+Tuning of Stuck Threads and connectionpool capacity in Console... - Done
+Patch:https://support.oracle.com/epmos/faces/DocumentDisplay?_afrLoop=131925330869252&parent=EXTERNAL_SEARCH&sourceId=PROBLEM&id=2465988.1&_afrWindowMode=0&_adf.ctrl-state=jof9pu9gt_102
+
+https://support.oracle.com/epmos/faces/DocumentDisplay?_afrLoop=96937498754114&parent=EXTERNAL_SEARCH&sourceId=HOWTO&id=2111430.1&_afrWindowMode=0&_adf.ctrl-state=ko12c04p5_53
+
+
+
+E:/app/Oracle/Middleware/Oracle_Home/ssl/biuatvtitrust.jks
+
+https://biuat.videojet.com/analytics/saw.dll?Dashboard&NQUser=srinivas.rudrakshala&NQPassword=srin1804R$V&Impersonate=vanmaaren_michael
+
+https://bi.videojet.com/analytics/saw.dll?Dashboard&NQUser=ImpUser&NQPassword=Impuser%24123&Impersonate=Martin_Olga
+
+http://prodbi12c.videojet.com/analytics/saw.dll?Dashboard&NQUser=ImpUser&NQPassword=Impuser%24123&Impersonate=PATRICK.STOLCKE
+
+https://biuat.videojet.com/analytics/saw.dll?Dashboard&NQUser=ImpUser&NQPassword=Impuser$123&Impersonate=Martin_Olga
+
+https://bidev.videojet.com/analytics/saw.dll?Dashboard&NQUser=ImpUser&NQPassword=Impuser$123&Impersonate=kancharla_chowdary
+
+
+http://pidwdlsvap0398.vti.pidnet.net/analytics/saw.dll?Dashboard&NQUser=ImpUser&NQPassword=Impuser$123&Impersonate=Martin_Olga
+
+
+https://bi.videojet.com/analytics/saw.dll?Dashboard&NQUser=ImpUser&NQPassword=Impuser$123&Impersonate=Martin_Olga
